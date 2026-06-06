@@ -1,0 +1,20 @@
+# Build outputs
+.gradle/
+build/
+app/build/
+fsrs/build/
+
+# Local config — sdk path is machine-specific
+local.properties
+
+# Android Studio / IDE
+*.iml
+.idea/
+.DS_Store
+
+# APKs and release artefacts
+*.apk
+*.aab
+
+# Room schema exports — keep these (they're migration history)
+# app/schemas/  ← intentionally NOT ignored
